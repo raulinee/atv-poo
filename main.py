@@ -12,7 +12,7 @@ while True:
     print("5 - Devolver Item")
     print("6 - Sair")
 
-    opcao = input("Escolha uma opção")
+    opcao = input("Escolha uma opção: ")
 
     if opcao == "1":
         codigo = input("Código: ")
@@ -48,7 +48,7 @@ while True:
         biblioteca.devolver_item(codigo)
 
     elif opcao == "6":
-        print("Encerrando o sistema...")
+        print("Saindo do sistema...")
         break
 
     else:

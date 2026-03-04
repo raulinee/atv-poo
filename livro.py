@@ -1,10 +1,16 @@
 from item_biblioteca import ItemBiblioteca
 
 class Livro(ItemBiblioteca):
-    def _init_(self, codigo, titulo, ano, autor, paginas):
-        super()._init_(codigo, titulo, ano)
+    def __init__(self, codigo, titulo, ano, autor, paginas):
+        super().__init__(codigo, titulo, ano)
         self.__autor = autor
         self.__paginas = paginas
 
     def exibir_detalhes(self):
-        print(f"[Livro] {self.titulo()} - {self.__autor}")
+        print("=== Livro ===")
+        print(f"Código: {self.codigo()}")
+        print(f"Título: {self.titulo()}")
+        print(f"Ano: {self.ano()}")
+        print(f"Autor: {self.__autor}")
+        print(f"Páginas: {self.__paginas}")
+        print(f"Disponível: {self.disponivel()}")

@@ -1,10 +1,16 @@
 from item_biblioteca import ItemBiblioteca
 
 class Revista(ItemBiblioteca):
-    def _init_(self, codigo, titulo, ano, edicao, mes):
-        super()._init_(codigo, titulo, ano)
+    def __init__(self, codigo, titulo, ano, edicao, mes):
+        super().__init__(codigo, titulo, ano)
         self.__edicao = edicao
         self.__mes = mes
     
     def exibir_detalhes(self):
-        print(f"[Revista] {self.titulo} - {self.__mes}")
+        print("=== Revista ===")
+        print(f"Código: {self.codigo()}")
+        print(f"Título: {self.titulo()}")
+        print(f"Ano: {self.ano()}")
+        print(f"Edição: {self.__edicao}")
+        print(f"Mês: {self.__mes}")
+        print(f"Disponível: {self.disponivel()}")

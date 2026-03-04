@@ -1,5 +1,5 @@
 class ItemBiblioteca:
-    def _init_(self, codigo, titulo, ano):
+    def __init__(self, codigo, titulo, ano):
         self.__codigo = codigo
         self.__titulo = titulo
         self.__ano = ano
