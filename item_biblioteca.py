@@ -1,4 +1,4 @@
-class itemBiblioteca:
+class ItemBiblioteca:
     def _init_(self,codigo,titulo,ano):
         self.__codigo = codigo
         self.__titulo = titulo
