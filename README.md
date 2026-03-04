@@ -29,5 +29,5 @@ Permite cadastrar, listar, emprestar e devolver itens pelo *código*.
 1. Clone o projeto:
 
 ```bash
-git clone <https://github.com/raulinee/atv-poo>
+git clone <https://github.com/raulinee/atv-poo.git>
 cd biblioteca-poo
