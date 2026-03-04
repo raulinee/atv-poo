@@ -7,4 +7,4 @@ class Livro(ItemBiblioteca):
         self.__paginas = paginas
 
     def exibir_detalhes(self):
-        print(f"[Livro] (self.titulo()) - (self.__autor)")
+        print(f"[Livro] {self.titulo()} - {self.__autor}")

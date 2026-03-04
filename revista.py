@@ -5,6 +5,6 @@ class Revista(ItemBiblioteca):
         super()._init_(codigo, titulo, ano)
         self.__edicao = edicao
         self.__mes = mes
-
+    
     def exibir_detalhes(self):
-        print(f"[Revista] (self.titulo) - (self.__mes)")
+        print(f"[Revista] {self.titulo} - {self.__mes}")

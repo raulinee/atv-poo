@@ -7,7 +7,7 @@ class Biblioteca:
 
     def listar_itens(self):
         for item in self.__itens:
-            item.exiir_detalhes()
+            item.exibir_detalhes()
 
     def buscar_por_codigo(self, codigo):
         for item in self.__itens:
@@ -18,15 +18,16 @@ class Biblioteca:
     def emprestar_item(self, codigo):
         item = self.buscar_por_codigo(codigo)
         if item:
-            item.emprestar()
+            item.emprestar() 
         else:
-            print(f"Item com código {codigo} não encontrado.")
+            print("Item não encontrado.")
 
     def devolver_item(self, codigo):
         item = self.buscar_por_codigo(codigo)
         if item:
             item.devolver()
+        for item in self.__itens:
+            item.exibir_detalhes()
         else:
             print(f"Item com código {codigo} não encontrado.")
-        for item in self.__itens:
-            item.exibir.detalhes()
+        

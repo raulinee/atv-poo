@@ -1,5 +1,5 @@
 class ItemBiblioteca:
-    def _init_(self,codigo,titulo,ano):
+    def _init_(self, codigo, titulo, ano):
         self.__codigo = codigo
         self.__titulo = titulo
         self.__ano = ano
@@ -16,3 +16,17 @@ class ItemBiblioteca:
     
     def disponivel(self):
         return self.__disponivel
+    
+    def emprestar(self):
+        if self.__disponivel:
+            self.__disponivel = False
+            print(f"Item: {self.__titulo} emprestado!")
+        else:
+            print("Item já emprestado!")
+
+    def devolver(self):
+        if not self.__disponivel:
+            self.__disponivel = True
+            print(f"Item {self.__titulo} devolvido!")
+        else:
+            print("Item já disponivel!")
